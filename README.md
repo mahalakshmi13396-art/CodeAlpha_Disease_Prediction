@@ -62,4 +62,4 @@ The model is evaluated using:
 This project is developed for educational purposes only. It is not intended for real-world medical diagnosis or clinical decision-making.
 
 ## Author
-Mahalakshmi
+P.Mahalakshmi
